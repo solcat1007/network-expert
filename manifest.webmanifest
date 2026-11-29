@@ -1,0 +1,12 @@
+{
+  "name": "网络故障诊断专家系统",
+  "short_name": "网络排障专家",
+  "description": "网络排障助手 · 故障定位 / 诊断命令 / 修复建议",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071b18",
+  "theme_color": "#34d399",
+  "lang": "zh-CN",
+  "icons": []
+}
